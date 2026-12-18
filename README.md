@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17592324.svg)](https://doi.org/10.5281/zenodo.17592324)
+
 <img src="vignettes/images/logo.png" width="200">
 
 # MargheRita: streamlining MS-DIAL output analysis and metabolite identification in R
@@ -28,4 +30,3 @@ Contacts:
 See https://emosca-cnr.github.io/margheRita/articles/margheRita.html
 
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17592324.svg)](https://doi.org/10.5281/zenodo.17592324)
