@@ -27,3 +27,5 @@ Contacts:
 
 See https://emosca-cnr.github.io/margheRita/articles/margheRita.html
 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17592324.svg)](https://doi.org/10.5281/zenodo.17592324)
